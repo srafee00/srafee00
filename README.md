@@ -8,7 +8,7 @@ Hello, I am a Cybersecurity graduate with U.S. citizenship and CompTIA Security+
 ## Objective
 
 I’ve developed a strong foundation in securing systems and understanding modern threat landscapes. As an aspiring security professional, I’m eager to contribute to safeguarding digital assets through threat detection, analysis, and continuous hands-on learning.
--  **Education**: Bachelor of Applied Science in Cybersecurity — George Mason University (Graduated May 2025)
+-  **Education**: Bachelor of Applied Science in Cybersecurity | George Mason University (Graduated May 2025)
 -  **Certifications**: CompTIA Security+ | LetsDefend SOC Analyst Learning Path | CompTIA Linux+ (In Progress)
 -  **Skills**: Security Monitoring, SIEM Alert Analysis, Threat Detection, Linux & Windows Admin, Network Security, MITRE ATT&CK, NIST, Wireshark, Nmap 
 -  **Interests**: SOC workflows, cyber threat investigation, phishing awareness, and continuous hands-on learning through labs, simulations
