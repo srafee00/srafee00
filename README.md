@@ -14,16 +14,6 @@ I’ve developed a strong foundation in securing systems and understanding moder
 -  **Interests**: SOC workflows, cyber threat investigation, phishing awareness, and continuous hands-on learning through labs, simulations
 -  **Current Work**: COO & Technical Operations at Net Y Solutions — coordinating digital projects and implementing security best practices such as 2FA, RBAC, and phishing awareness to protect workflows in a remote-first environment.
 
-
-## Skills
-
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| Threat Hunting & Intelligence |[APT29 (Cozy Bear) Presentation](https://www.youtube.com/watch?v=cpBbEG151IA)|
-| LAMP Security Controls | [LAMP Stack Security Controls (PDF)](./LAMP-Security-Controls.pdf) |
-| Security Testing & Strategy | [Security Analysis and Tool Deployment (PDF)](./Security%20Analysis%20and%20Tool%20Deployment%20.pdf) |
-| Network Traffic Analysis | [Investigation Report (PDF)](./NetworkTrafficAnalysis.pdf) |
-
 ## Tools
 
 ### Network
