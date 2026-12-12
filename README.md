@@ -12,7 +12,7 @@ I’ve developed a strong foundation in securing systems and understanding moder
 -  **Certifications**: CompTIA Security+ | LetsDefend SOC Analyst Learning Path | CompTIA Linux+ (In Progress)
 -  **Skills**: Security Monitoring, SIEM Alert Analysis, Threat Detection, Linux & Windows Admin, Network Security, MITRE ATT&CK, NIST, Wireshark, Nmap 
 -  **Interests**: SOC workflows, cyber threat investigation, phishing awareness, and continuous hands-on learning through labs, simulations
--  **Current Work**: COO & Technical Operations at Net Y Solutions — coordinating digital projects and implementing security best practices such as 2FA, RBAC, and phishing awareness to protect workflows in a remote-first environment.
+
 
 ## Tools
 
